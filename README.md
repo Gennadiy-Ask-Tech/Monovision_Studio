@@ -4,7 +4,7 @@
 
 ## 🚀 Демонстрация
 
-Посмотреть работающий сайт вживую можно по ссылке: [Сайт Monovision Studio](https://gennadiy-ask-tech.github.io/Monovision_Studio/)
+Посмотреть работающий сайт вживую можно по ссылке: [Сайт Monovision Studio](https://gennadiy-devtech.github.io/Monovision_Studio/)
 
 ## 🛠 Используемые технологии
 
@@ -24,4 +24,4 @@
 
 ## ✍️ Автор
 
-- **Gennadiy Denisenko (Gennadiy-Ask-Tech)** — Адаптивная верстка.
+- **Gennadiy Denisenko (Gennadiy-DevTech)** — Адаптивная верстка.
